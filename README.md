@@ -1,6 +1,3 @@
-# auth-mart
-authentic-mart/ Main website, pages, stylesheets, assets, and policy pages)te source files (HTML}  
-
 # Authentic Mart India
 A responsive multi-page clothing affiliate and reselling web storefront featuring curated men's, women's, girls', and children's fashion collections, transparent affiliate disclosures, and an integrated support assistant.
 

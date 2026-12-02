@@ -2,7 +2,7 @@
 A responsive multi-page clothing affiliate and reselling web storefront featuring curated men's, women's, girls', and children's fashion collections, transparent affiliate disclosures, and an integrated support assistant.
 
 ## Project Structure
-- `authentic-mart/` â€” Main website source files (HTML pages, stylesheets, assets, and policy pages)
+- `authentic-mart/Main website source files (HTML pages, stylesheets, assets, and policy pages)
 
 ## Features
 - Category-wise apparel browsing (Men, Women, Girls, Kids)
